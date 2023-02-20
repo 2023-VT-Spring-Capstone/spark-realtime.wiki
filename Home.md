@@ -5,5 +5,6 @@ pring IoC 容器和 bean 的介绍
 2. https://www.jianshu.com/p/07af9dbbbc4b
 
 Kafka Listeners - Explained
+0. https://www.youtube.com/watch?v=L--VuzFiYrM&ab_channel=OttoCodes
 1. https://rmoff.net/2018/08/02/kafka-listeners-explained/
 2. https://docs.confluent.io/platform/current/kafka/multi-node.html#troubleshooting
