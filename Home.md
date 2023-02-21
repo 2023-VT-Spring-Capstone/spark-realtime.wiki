@@ -8,3 +8,6 @@ Kafka Listeners - Explained
 0. https://www.youtube.com/watch?v=L--VuzFiYrM&ab_channel=OttoCodes
 1. https://rmoff.net/2018/08/02/kafka-listeners-explained/
 2. https://docs.confluent.io/platform/current/kafka/multi-node.html#troubleshooting
+
+快速建置專案工具 Spring Initializr:
+> https://start.spring.io/
