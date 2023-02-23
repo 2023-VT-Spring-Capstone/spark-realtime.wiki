@@ -14,3 +14,6 @@ Kafka Listeners - Explained
 
 前端參考
 > https://github.com/guanquann/Stocksera
+
+sentiment analysis
+> https://github.com/sridharswamy/Twitter-Sentiment-Analysis-Using-Spark-Streaming-And-Kafka/tree/master/Dataset
