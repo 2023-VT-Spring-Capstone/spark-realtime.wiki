@@ -19,3 +19,5 @@ sentiment analysis
 > with scala: https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis
 
 > positive and negative words: https://github.com/sridharswamy/Twitter-Sentiment-Analysis-Using-Spark-Streaming-And-Kafka/tree/master/Dataset
+
+> https://github.com/PhantomInsights/subreddit-analyzer
