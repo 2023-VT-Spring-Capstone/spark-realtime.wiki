@@ -15,6 +15,26 @@ Kafka Listeners - Explained
 前端參考
 > https://github.com/guanquann/Stocksera
 
+Stock price APIs
+
+1. Alpha Vantage - provides real-time and historical stock data, technical indicators, and other financial market data through a REST API.
+
+2. Yahoo Finance API - allows developers to access a variety of financial market data including stock prices, market news, and financial statements.
+
+3. IEX Cloud - provides real-time and historical stock prices, market data, and financial news through a REST API.
+
+4. Polygon - provides real-time and historical stock prices, market data, and financial news through a REST API.
+
+5. Intrinio - provides a variety of financial market data, including stock prices, financial statements, and news, through a REST API.
+
+6. Quandl - offers financial, economic, and alternative data through a REST API.
+
+7. EOD Historical Data - offers historical market data for stocks, bonds, futures, options, and other securities through a REST API.
+
+
+
+
+
 sentiment analysis
 > with scala: https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis
 
