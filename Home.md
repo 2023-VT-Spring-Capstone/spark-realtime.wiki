@@ -14,6 +14,8 @@ Kafka Listeners - Explained
 
 前端參考
 > https://github.com/guanquann/Stocksera
+> Real Time UI with Apache Kafka Streaming Analytics of Fast Data and Server Push
+https://www.slideshare.net/lucasjellema/real-time-ui-with-apache-kafka-streaming-analytics-of-fast-data-and-server-push
 
 Stock price APIs
 
@@ -31,9 +33,14 @@ Stock price APIs
 
 7. EOD Historical Data - offers historical market data for stocks, bonds, futures, options, and other securities through a REST API.
 
+Reddit API
+1. https://github.com/PhantomInsights/subreddit-analyzer
+2. https://github.com/asad70/reddit-sentiment-analysis
+3. https://www.reddit.com/dev/api/
+4. https://praw.readthedocs.io/en/stable/getting_started/quick_start.html
 
-
-
+Twitter API
+1. https://github.com/Twitter4J/Twitter4J
 
 sentiment analysis
 > with scala: https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis
