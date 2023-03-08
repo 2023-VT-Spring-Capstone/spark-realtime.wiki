@@ -43,8 +43,18 @@ Twitter API
 1. https://github.com/Twitter4J/Twitter4J
 
 sentiment analysis
-> with scala: https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis
 
-> positive and negative words: https://github.com/sridharswamy/Twitter-Sentiment-Analysis-Using-Spark-Streaming-And-Kafka/tree/master/Dataset
+
+> wallstreetbets sentiment analysis on stock prices using NLP: 
+
+https://medium.com/nerd-for-tech/wallstreetbets-sentiment-analysis-on-stock-prices-using-natural-language-processing-ed1e9e109a37
+
+> with scala: 
+
+https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis
+
+> positive and negative words: 
+
+https://github.com/sridharswamy/Twitter-Sentiment-Analysis-Using-Spark-Streaming-And-Kafka/tree/master/Dataset
 
 > https://github.com/PhantomInsights/subreddit-analyzer
